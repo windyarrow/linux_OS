@@ -1,0 +1,10 @@
+{
+  "arch": "aarch64",
+  "data-layout": "e-m:e-p:64:64-i128:128-n32:64-S128",
+  "llvm-target": "aarch64-unknown-none",
+  "os": "none",
+  "target-endian": "little",
+  "target-pointer-width": "64",
+  "features": "+reserve-x1-x3-x5-x7-x9-x11-x13-x15,+neon,+fp-armv8,+aarch64",
+  "executables": true
+}

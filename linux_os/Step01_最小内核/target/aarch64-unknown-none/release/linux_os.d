@@ -1,0 +1,1 @@
+/home/arrow/MyProject/OS/redoxkernel/kernel/Study/linux_os/Step01_最小内核/target/aarch64-unknown-none/release/linux_os: /home/arrow/MyProject/OS/redoxkernel/kernel/Study/linux_os/Step01_最小内核/src/arch/aarch64.rs /home/arrow/MyProject/OS/redoxkernel/kernel/Study/linux_os/Step01_最小内核/src/arch/mod.rs /home/arrow/MyProject/OS/redoxkernel/kernel/Study/linux_os/Step01_最小内核/src/main.rs

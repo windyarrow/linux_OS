@@ -1,0 +1,12 @@
+{
+  "arch": "x86_64",
+  "data-layout": "e-m:e-p:64:64-i128:128-n32:64-S128",
+  "llvm-target": "x86_64-unknown-none",
+  "os": "none",
+  "target-endian": "little",
+  "target-pointer-width": "64",
+  "features": "-mmx,-sse,-sse2,-sse3,-ssse3,-sse4.1,-sse4.2,-xop,-fma,-avx,-avx2,-avx512dq,-avx512dl,-avx512bw,-avx512b",
+  "executables": true,
+  "linker": "rust-lld",
+  "linker-args": ["-T", "linkers/x86_64.ld"]
+}
